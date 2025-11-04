@@ -1,0 +1,6 @@
+Open https://www.google.com/ncr
+Type "playwright" into google.search_input
+Press ENTER
+Wait for google.results_container
+Expect to see text "Playwright" in google.result_heading
+Take a screenshot

@@ -1,0 +1,24 @@
+{
+  "namespace": "profile",
+  "pages": { "profile": ["avatar", "display_name", "save"] },
+  "locators": {
+    "avatar": {
+      "id": "avatar",
+      "selector": "[data-test='avatar'] img",
+      "by": "css",
+      "description": "User avatar image"
+    },
+    "display_name": {
+      "id": "display_name",
+      "selector": "#displayName",
+      "by": "css",
+      "roles": ["textbox"]
+    },
+    "save": {
+      "id": "save",
+      "selector": "[role='button'][name='Save']",
+      "by": "role",
+      "description": "Save button"
+    }
+  }
+}

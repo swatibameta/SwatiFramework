@@ -1,0 +1,25 @@
+{
+  "namespace": "home",
+  "pages": { "home": ["banner", "cta"] },
+  "locators": {
+    "banner": {
+      "id": "banner",
+      "selector": "h1.welcome",
+      "by": "css",
+      "description": "Welcome banner on home"
+    },
+    "cta": {
+      "id": "cta",
+      "selector": "button[data-test='start']",
+      "by": "css",
+      "description": "Primary call-to-action button",
+      "fallbacks": ["cta.alt"]
+    },
+    "cta.alt": {
+      "id": "cta.alt",
+      "selector": "button.start",
+      "by": "css",
+      "priority": 2
+    }
+  }
+}

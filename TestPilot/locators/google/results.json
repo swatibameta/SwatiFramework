@@ -1,0 +1,26 @@
+{
+  "namespace": "google",
+  "pages": {
+    "results": ["results_container", "result_heading"]
+  },
+  "locators": {
+    "results_container": {
+      "id": "results_container",
+      "selector": "div#search",
+      "by": "css",
+      "description": "Main results container on SERP",
+      "roles": ["region"],
+      "page": "results",
+      "priority": 1
+    },
+    "result_heading": {
+      "id": "result_heading",
+      "selector": "div#search h3",
+      "by": "css",
+      "description": "Generic result title heading for assertions",
+      "roles": ["heading"],
+      "page": "results",
+      "priority": 1
+    }
+  }
+}

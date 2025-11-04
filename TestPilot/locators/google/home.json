@@ -1,0 +1,35 @@
+{
+  "namespace": "google",
+  "pages": {
+    "home": ["search_input", "search_button", "lucky_button"]
+  },
+  "locators": {
+    "search_input": {
+      "id": "search_input",
+      "selector": "textarea[name='q'], input[name='q']",
+      "by": "css",
+      "description": "Google search box",
+      "roles": ["textbox"],
+      "page": "home",
+      "priority": 1
+    },
+    "search_button": {
+      "id": "search_button",
+      "selector": "[name='btnK']",
+      "by": "css",
+      "description": "Google Search button (appears after typing)",
+      "roles": ["button"],
+      "page": "home",
+      "priority": 1
+    },
+    "lucky_button": {
+      "id": "lucky_button",
+      "selector": "[name='btnI']",
+      "by": "css",
+      "description": "I'm Feeling Lucky button",
+      "roles": ["button"],
+      "page": "home",
+      "priority": 2
+    }
+  }
+}

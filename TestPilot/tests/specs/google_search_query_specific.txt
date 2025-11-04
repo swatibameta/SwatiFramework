@@ -1,0 +1,6 @@
+Open https://www.google.com/ncr
+Type "openai" into google.search_input
+Click google.search_button
+Wait for google.results_container
+Expect to see text "OpenAI" in google.result_heading
+Take a screenshot
